@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "coverage_radius_m": 2000,
+  "coverage_definition": "fraction_of_model_valid_cell_centres_within_radius",
+  "comparison": "within_area_percentile_not_reference_period_anomaly",
+  "quantile_method": "linear",
+  "percentile_rank": "fraction_of_valid_area_values_less_than_or_equal",
+  "eligibility": "model_grid_screen_only_access_requires_operator_review",
+  "status": "proposed_for_demonstration"
+}

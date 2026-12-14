@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "minimum_samples_for_experimental_update": 2,
+  "maximum_sample_distance_m": 2000,
+  "maximum_depth_difference_m": 0.51,
+  "accepted_value_qc": [1, 2],
+  "same_utc_day_required": true,
+  "model": "log_chlorophyll_fixed_hyperparameter_gaussian_process_residual",
+  "kernel": "radial_basis_function_on_local_equirectangular_coordinates",
+  "length_scale_m": 5000,
+  "signal_std_log": 0.7,
+  "noise_std_log": 0.25,
+  "jitter": 1e-8,
+  "log_floor_ug_l": 0.001,
+  "interval_multiplier": 1.96,
+  "minimum_holdout_observations": 3,
+  "minimum_holdout_platforms": 2,
+  "hyperparameter_status": "proposed_demonstration_assumptions_not_fitted_or_calibrated",
+  "scientific_validation": "unavailable_without_independent_held_out_chlorophyll_observations"
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "signal_weight": 0.65,
+  "coverage_weight": 0.35,
+  "signal_normalisation": "fraction_of_valid_scoped_predictions_less_than_or_equal",
+  "coverage_normalisation": "incremental_uncovered_cells_divided_by_maximum_among_current_feasible_choices",
+  "coverage_radius_m": 2000,
+  "tie_break": "site_id_ascending",
+  "even_coverage_first_site": "southernmost_then_westernmost_then_site_id",
+  "status": "proposed_demonstration_weights_not_optimised",
+  "interpretation": "Priority score is a relative decision score, not a probability, ecological status, proven optimum or route."
+}

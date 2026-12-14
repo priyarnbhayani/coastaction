@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "temporal_rule": "same_utc_day",
+  "maximum_field_distance_m": 2000,
+  "maximum_field_depth_difference_m": 0.51,
+  "minimum_satellite_valid_fraction": 0.25,
+  "satellite_aggregation": "area_weighted_mean_native_pixel_centres_in_model_cell",
+  "satellite_depth_support": "optical_surface_context_not_fixed_bottle_depth",
+  "field_measurement": "CPHL",
+  "accepted_value_qc": [1, 2],
+  "status": "proposed_pilot_rules_not_field_validated"
+}
