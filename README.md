@@ -2,7 +2,7 @@
 
 [Compare sampling plans across four study areas](https://priyarnbhayani.github.io/#coast)
 
-Darshil and I looked at where to collect four water samples. We compared two reasons for visiting a site. One was a high estimate of chlorophyll-a. The other was a gap between the satellite reading and the marine model’s estimate. In Skagerrak, the plan that covered more nearby cells also left the average cell farther from a sampling site.
+Darshil and I looked at where to collect water samples if we could visit only four sites. We compared sites where the marine model predicted high chlorophyll-a levels with sites where its estimates differed most from satellite observations.
 
 ![Kattegat source disagreement map, four visits and strategy comparison](docs/kattegat.png)
 
@@ -30,7 +30,7 @@ The balanced planner greedily combines relative signal rank (65%) and incrementa
 | [Landskrona · 15 Jul 2023](demo/landskrona/comparison.csv) | 12.1% | 12.9% | 15.5% |
 | [Kattegat · 28 Oct 2026](demo/kattegat/comparison.csv) | 4.3% | 4.3% | 5.9% |
 
-The two approaches give different results when measured by distance. In Skagerrak, the mean distance from a grid cell to the nearest visit was 12.2 km for spread sites and 20.6 km for the balanced plan. A monitoring team concerned with regional representation might choose the spread plan.
+In Skagerrak, the balanced plan put more grid cells within 2 km of a visit, but the average distance to the nearest visit across the whole area rose from 12.2 km to 20.6 km. Spreading the visits out may make more sense for a team trying to cover the region as a whole.
 
 ## Evidence and limits
 
