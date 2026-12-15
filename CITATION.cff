@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it in your research."
+type: software
+title: "CoastAction"
+authors:
+  - family-names: Bhayani
+    given-names: Priya
+  - name: Darshil
+repository-code: "https://github.com/priyarnbhayani/coastaction"
+url: "https://priyarnbhayani.github.io/#coast"

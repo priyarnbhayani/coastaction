@@ -1,5 +1,7 @@
 # CoastAction
 
+[Compare sampling plans across four study areas](https://priyarnbhayani.github.io/#coast)
+
 CoastAction compares where a coastal monitoring team could collect four water samples under two different priorities. One gives preference to high chlorophyll-a estimates. The other gives preference to locations where a marine model and satellite observations disagree.
 
 ![Kattegat source disagreement map, four visits and strategy comparison](docs/kattegat.png)
@@ -47,4 +49,4 @@ The original data, credentials and model weights are excluded from this branch o
 
 Generated using E.U. Copernicus Marine Service Information. [Baltic biogeochemical model](https://doi.org/10.48670/moi-00009) · [Ocean colour](https://doi.org/10.48670/moi-00079) · [In situ observations](https://doi.org/10.48670/moi-00032). Coastline from Natural Earth. Research seabed fixture from EMODnet Bathymetry 2022. Two catalogue snapshots omit contact addresses.
 
-CoastAction is a collaborative hackathon project by Priya Bhayani and Darshil. This private portfolio edition adds a compact case explorer and regression tests with Codex assistance. Verify data, media and team permissions before public distribution.
+CoastAction is a collaborative hackathon project by Priya Bhayani and Darshil. This portfolio edition adds a compact case explorer and regression tests with Codex assistance. Check data, media and team permissions before redistributing this work.
