@@ -76,7 +76,7 @@ def build(source, destination):
               "source_version": version, "source_sha256": hashlib.sha256(raw).hexdigest(),
               "crs": "EPSG:4326", "extent": EXTENT, "segments": segments}
     destination.parent.mkdir(parents=True, exist_ok=True)
-    destination.write_text(json.dumps(output, separators=(",", ":"), allow_nan=False) + "\n")
+    destination.write_text(json.dumps(output, separators=(",", ":"), allow_nan=False) + "\n", newline="\n")
     print(f"Wrote {len(segments)} coastline segments to {destination}")
 
 

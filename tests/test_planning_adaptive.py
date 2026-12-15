@@ -206,7 +206,17 @@ def test_plan_run_and_streamlit_workspace(tmp_path,monkeypatch):
     import socket
     def blocked(*args,**kwargs):raise AssertionError("Unexpected network access during cached demo")
     with monkeypatch.context() as offline:
-        offline.setattr(socket.socket,"connect",blocked)
+        # Windows asyncio creates its wakeup pair over local loopback.
+        # Keep blocking all application connections, even to localhost.
+        import sys
+        connect = socket.socket.connect
+        def guarded_connect(sock, address):
+            if (sys.platform == "win32" and isinstance(address, tuple)
+                    and address[0] in ("127.0.0.1", "::1")
+                    and sys._getframe(1).f_code is socket._fallback_socketpair.__code__):
+                return connect(sock, address)
+            blocked()
+        offline.setattr(socket.socket,"connect",guarded_connect)
         offline.setattr(socket,"create_connection",blocked)
         app=AppTest.from_string(f"from pathlib import Path\nfrom coastaction.ui.workspace import render\nrender(Path({str(tmp_path)!r}))",default_timeout=60).run()
     assert not app.exception and not app.error and [t.label for t in app.tabs]==["Plan","Evidence","Results"]

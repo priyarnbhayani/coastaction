@@ -1,0 +1,676 @@
+{
+  "id": "cmems_obs_oc_bal_bgc_tur-spm-chl_nrt_l3-hr-mosaic_P1D-m_202107",
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/datacube/v2.1.0/schema.json"
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          8.999825296995105,
+          53.00046296296296
+        ],
+        [
+          8.999825296995105,
+          65.99953703703704
+        ],
+        [
+          31.000174703004888,
+          65.99953703703704
+        ],
+        [
+          31.000174703004888,
+          53.00046296296296
+        ],
+        [
+          8.999825296995105,
+          53.00046296296296
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    8.999825296995105,
+    53.00046296296296,
+    31.000174703004888,
+    65.99953703703704
+  ],
+  "properties": {
+    "datetime": null,
+    "start_datetime": "2020-01-01T00:00:00Z",
+    "end_datetime": "2026-10-28T00:00:00Z",
+    "Conventions": "CF-1.7",
+    "TileSize": "877:1049",
+    "cmd_data_type": "Grid",
+    "cmems_dataset": "cmems_obs_oc_bal_bgc_tur-spm-chl_nrt_l3-hr-mosaic_P1D-m",
+    "cmems_product_id": "OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202",
+    "contact": "https://marine.copernicus.eu/",
+    "creator_email": "contact omitted",
+    "creator_name": "BC, RBINS, and VITO for CMEMS",
+    "creator_url": "https://www.brockmann-consult.de/",
+    "date_created": "20210813T073402Z",
+    "geospatial_lat_max": "66.0",
+    "geospatial_lat_min": "53.0",
+    "geospatial_lat_resolution": "9.25925925925926E-4",
+    "geospatial_lat_units": "degrees_north",
+    "geospatial_lon_max": "31.001048218029347",
+    "geospatial_lon_min": "8.998951781970646",
+    "geospatial_lon_resolution": "0.0017470300489168414",
+    "geospatial_lon_units": "degrees_east",
+    "geospatial_vertical_max": "0",
+    "geospatial_vertical_min": "0",
+    "history": "Calvalus 2.21 mosaic generation; Acolite 20210203; C2RCC 8.0cv; Idepix 8.0cv; HROC L2W 20201223; Calvalus 2.21 aggregation",
+    "id": "20200101_P1D_CMEMS_HROC_L3_tur-spm-chl_BAL__100m-v01.0.nc",
+    "institution": "Brockmann Consult GmbH, RBINS, VITO for CMEMS, Mercator Ocean",
+    "keywords": "ocean color, water quality, reflectance, Copernicus CMEMS",
+    "keywords_vocabulary": "NASA Global Change Master Directory (GCMD) Science keywords",
+    "originalLicense": "CMEMS data license",
+    "naming_authority": "org.esa-cci",
+    "platform": "Sentinel-2",
+    "product_version": "v01.0",
+    "project": "CMEMS High Resolution Ocean Colour",
+    "references": "https://marine.copernicus.eu/",
+    "region": "BAL",
+    "sensor": "MSI",
+    "source": "Sentinel-2 MSI L1C",
+    "spatial_resolution": "100m",
+    "standard_name_vocabulary": "NetCDF Climate and Forecast (CF) Metadata Convention",
+    "start_date": "01-JAN-2020 00:00:00.000000",
+    "stop_date": "01-JAN-2020 00:00:00.000000",
+    "summary": "The HR-OC product has been processed from Sentinel-2 MSI L1C by pixel identification, atmospheric correction, in-water retrieval, spatio-temporal aggregation, and tiling. It covers six European coastal regions.",
+    "tile": "",
+    "time_coverage_duration": "P1D",
+    "time_coverage_resolution": "P1D",
+    "time_coverage_start": "20200101T000000Z",
+    "time_coverage_stop": "20200101T235959Z",
+    "title": "CMEMS HR-OC Baltic Sea transparency (spm, tur) and geophysical (chl) daily observations mosaic",
+    "tracking_id": "a3dc2728-bf39-4340-987f-143749e6e317",
+    "cube:dimensions": {
+      "time": {
+        "type": "temporal",
+        "extent": [
+          "2020-01-01T00:00:00Z",
+          "2026-10-28T00:00:00Z"
+        ],
+        "step": "P1D"
+      },
+      "latitude": {
+        "type": "spatial",
+        "axis": "y",
+        "extent": [
+          53.00046296296296,
+          65.99953703703704
+        ],
+        "step": 0.0009259259259259264,
+        "reference_system": 4326
+      },
+      "longitude": {
+        "type": "spatial",
+        "axis": "x",
+        "extent": [
+          8.999825296995105,
+          31.000174703004888
+        ],
+        "step": 0.0017470300489168412,
+        "reference_system": 4326
+      }
+    },
+    "cube:variables": {
+      "CHL": {
+        "id": "CHL",
+        "dimensions": [
+          "time",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "mg m-3",
+        "standardName": "mass_concentration_of_chlorophyll_a_in_sea_water",
+        "abbreviation": "CHL",
+        "name": {
+          "en": "Chlorophyll-a concentration derived from MSI L2R using HR-OC L2W processor"
+        },
+        "unitConversion": null,
+        "missingValue": null,
+        "offset": null,
+        "scale": null,
+        "valueMin": 0.29958399534225466,
+        "valueMax": 21.006364059448224,
+        "valueDiffMax": 10.353390032052985,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": false,
+        "colormapId": "algae",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "SPM": {
+        "id": "SPM",
+        "dimensions": [
+          "time",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "g m-3",
+        "standardName": "mass_concentration_of_suspended_matter_in_sea_water",
+        "abbreviation": "SPM",
+        "name": {
+          "en": "Suspended Particulate Matter derived from MSI L2R using HR-OC L2W processor"
+        },
+        "unitConversion": null,
+        "missingValue": null,
+        "offset": null,
+        "scale": null,
+        "valueMin": 0.11087083369493485,
+        "valueMax": 4.716592235565185,
+        "valueDiffMax": 2.302860700935125,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": false,
+        "colormapId": "dense",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "TUR": {
+        "id": "TUR",
+        "dimensions": [
+          "time",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "FNU",
+        "standardName": "sea_water_turbidity",
+        "abbreviation": "TUR",
+        "name": {
+          "en": "Turbidity derived from MSI L2R using HR-OC L2W processor"
+        },
+        "unitConversion": null,
+        "missingValue": null,
+        "offset": null,
+        "scale": null,
+        "valueMin": 0.19025848925113678,
+        "valueMax": 7.931133422851561,
+        "valueDiffMax": 3.870437466800212,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": false,
+        "colormapId": "viridis",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      }
+    },
+    "admp_in_preparation": false,
+    "admp_updated": "2026-10-29T15:22:04.481455Z",
+    "admp_released_date": null,
+    "admp_retired_date": null,
+    "admp_sample_period": "day",
+    "admp_updating_start_date": null,
+    "admp_updated_data": "2026-10-29T15:21:53.869Z",
+    "admp_title": "Turbidity, suspended matter, chlorophyll, mosaic"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.stac.json",
+      "title": "Copernicus Marine Data Store",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../product.stac.json",
+      "title": "OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../product.stac.json",
+      "title": "OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "native": {
+      "id": "native",
+      "href": "https://s3.waw3-1.cloudferro.com/mdl-native-15/native/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_tur-spm-chl_nrt_l3-hr-mosaic_P1D-m_202107",
+      "type": "application/x-netcdf",
+      "roles": [
+        "data"
+      ],
+      "title": "Native dataset",
+      "description": "The original, non-ARCO version of this dataset, as published by the data provider."
+    },
+    "wmts": {
+      "id": "wmts",
+      "href": "https://wmts.marine.copernicus.eu/teroWmts/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_tur-spm-chl_nrt_l3-hr-mosaic_P1D-m_202107?service=WMTS&request=GetCapabilities",
+      "type": "application/xml",
+      "roles": [
+        "visual"
+      ],
+      "title": "OGC Web Map Tile Service (WMTS)",
+      "description": "Georeferenced map tiles using the OGC WMTS standard."
+    },
+    "timeChunked": {
+      "id": "timeChunked",
+      "href": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-042/arco/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_tur-spm-chl_nrt_l3-hr-mosaic_P1D-m_202107/timeChunked.zarr",
+      "type": "application/vnd+zarr",
+      "roles": [
+        "data"
+      ],
+      "title": "Time-chunked dataset in Zarr",
+      "description": "An ARCO version of this dataset with a small chunk size in the temporal dimension.\n    \nNote that the link (`href`) associated to this asset is the base directory\nof this dataset, but it cannot be accessed directly.\n\nTo download this dataset or part of it, \nuse a library such as [xarray](https://docs.xarray.dev/).",
+      "xarray:open_kwargs": {
+        "consolidated": true
+      },
+      "viewDims": {
+        "time": {
+          "chunkLen": {
+            "CHL": 1,
+            "SPM": 1,
+            "TUR": 1
+          },
+          "len": 2493,
+          "units": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 1577836800000,
+            "max": 1793145600000,
+            "step": 86400000,
+            "len": 2493
+          }
+        },
+        "latitude": {
+          "chunkLen": {
+            "CHL": 1024,
+            "SPM": 1024,
+            "TUR": 1024
+          },
+          "len": 14040,
+          "units": "degrees_north",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 53.00046296296296,
+            "max": 65.99953703703704,
+            "step": 0.0009259259259259264,
+            "len": 14040
+          }
+        },
+        "longitude": {
+          "chunkLen": {
+            "CHL": 1024,
+            "SPM": 1024,
+            "TUR": 1024
+          },
+          "len": 12594,
+          "units": "degrees_east",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 8.999825296995105,
+            "max": 31.000174703004888,
+            "step": 0.0017470300489168412,
+            "len": 12594
+          }
+        }
+      },
+      "viewVariables": {
+        "CHL": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1553445.9259259258
+        },
+        "SPM": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1553445.9259259258
+        },
+        "TUR": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1553445.9259259258
+        }
+      },
+      "isAggregated": false
+    },
+    "downsampled4": {
+      "id": "downsampled4",
+      "href": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-042/arco/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_tur-spm-chl_nrt_l3-hr-mosaic_P1D-m_202107/downsampled4.zarr",
+      "type": "application/vnd+zarr",
+      "roles": [
+        "data",
+        "downsampled"
+      ],
+      "title": "Downsampled dataset (by 4) in Zarr",
+      "description": "An ARCO version of this dataset, downsampled in the spatial dimensions by 4.\n    \nNote that the link (`href`) associated to this asset is the base directory\nof this dataset, but it cannot be accessed directly.\n\nTo download this dataset or part of it, \nuse a library such as [xarray](https://docs.xarray.dev/).",
+      "xarray:open_kwargs": {
+        "consolidated": true
+      },
+      "viewDims": {
+        "time": {
+          "chunkLen": {
+            "CHL": 1,
+            "SPM": 1,
+            "TUR": 1
+          },
+          "len": 2493,
+          "units": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 1577836800000,
+            "max": 1793145600000,
+            "step": 86400000,
+            "len": 2493
+          }
+        },
+        "latitude": {
+          "chunkLen": {
+            "CHL": 1024,
+            "SPM": 1024,
+            "TUR": 1024
+          },
+          "len": 3510,
+          "units": "degrees_north",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 53.00046296296296,
+            "max": 65.99675925925926,
+            "step": 0.0037037037037037047,
+            "len": 3510
+          }
+        },
+        "longitude": {
+          "chunkLen": {
+            "CHL": 1024,
+            "SPM": 1024,
+            "TUR": 1024
+          },
+          "len": 3149,
+          "units": "degrees_east",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 8.999825296995105,
+            "max": 30.998427672955973,
+            "step": 0.0069881201956673656,
+            "len": 3149
+          }
+        }
+      },
+      "viewVariables": {
+        "CHL": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1553445.9259259258
+        },
+        "SPM": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1553445.9259259258
+        },
+        "TUR": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1553445.9259259258
+        }
+      },
+      "isAggregated": true
+    },
+    "downsampled8": {
+      "id": "downsampled8",
+      "href": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-042/arco/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_tur-spm-chl_nrt_l3-hr-mosaic_P1D-m_202107/downsampled8.zarr",
+      "type": "application/vnd+zarr",
+      "roles": [
+        "data",
+        "downsampled"
+      ],
+      "title": "Downsampled dataset (by 8) in Zarr",
+      "description": "An ARCO version of this dataset, downsampled in the spatial dimensions by 8.\n    \nNote that the link (`href`) associated to this asset is the base directory\nof this dataset, but it cannot be accessed directly.\n\nTo download this dataset or part of it, \nuse a library such as [xarray](https://docs.xarray.dev/).",
+      "xarray:open_kwargs": {
+        "consolidated": true
+      },
+      "viewDims": {
+        "time": {
+          "chunkLen": {
+            "CHL": 1,
+            "SPM": 1,
+            "TUR": 1
+          },
+          "len": 2493,
+          "units": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 1577836800000,
+            "max": 1793145600000,
+            "step": 86400000,
+            "len": 2493
+          }
+        },
+        "latitude": {
+          "chunkLen": {
+            "CHL": 1024,
+            "SPM": 1024,
+            "TUR": 1024
+          },
+          "len": 1755,
+          "units": "degrees_north",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 53.00046296296296,
+            "max": 65.99305555555556,
+            "step": 0.007407407407407408,
+            "len": 1755
+          }
+        },
+        "longitude": {
+          "chunkLen": {
+            "CHL": 1024,
+            "SPM": 1024,
+            "TUR": 1024
+          },
+          "len": 1575,
+          "units": "degrees_east",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 8.999825296995105,
+            "max": 30.998427672955973,
+            "step": 0.013976240391334731,
+            "len": 1575
+          }
+        }
+      },
+      "viewVariables": {
+        "CHL": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1553445.9259259258
+        },
+        "SPM": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1553445.9259259258
+        },
+        "TUR": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1553445.9259259258
+        }
+      },
+      "isAggregated": true
+    },
+    "downsampled16": {
+      "id": "downsampled16",
+      "href": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-042/arco/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_tur-spm-chl_nrt_l3-hr-mosaic_P1D-m_202107/downsampled16.zarr",
+      "type": "application/vnd+zarr",
+      "roles": [
+        "data",
+        "downsampled"
+      ],
+      "title": "Downsampled dataset (by 16) in Zarr",
+      "description": "An ARCO version of this dataset, downsampled in the spatial dimensions by 16.\n    \nNote that the link (`href`) associated to this asset is the base directory\nof this dataset, but it cannot be accessed directly.\n\nTo download this dataset or part of it, \nuse a library such as [xarray](https://docs.xarray.dev/).",
+      "xarray:open_kwargs": {
+        "consolidated": true
+      },
+      "viewDims": {
+        "time": {
+          "chunkLen": {
+            "CHL": 1,
+            "SPM": 1,
+            "TUR": 1
+          },
+          "len": 2493,
+          "units": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 1577836800000,
+            "max": 1793145600000,
+            "step": 86400000,
+            "len": 2493
+          }
+        },
+        "latitude": {
+          "chunkLen": {
+            "CHL": 878,
+            "SPM": 878,
+            "TUR": 878
+          },
+          "len": 878,
+          "units": "degrees_north",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 53.00046296296296,
+            "max": 65.99305555555556,
+            "step": 0.014814814814814815,
+            "len": 878
+          }
+        },
+        "longitude": {
+          "chunkLen": {
+            "CHL": 788,
+            "SPM": 788,
+            "TUR": 788
+          },
+          "len": 788,
+          "units": "degrees_east",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 8.999825296995105,
+            "max": 30.998427672955973,
+            "step": 0.027952480782669462,
+            "len": 788
+          }
+        }
+      },
+      "viewVariables": {
+        "CHL": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1553445.9259259258
+        },
+        "SPM": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1553445.9259259258
+        },
+        "TUR": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1553445.9259259258
+        }
+      },
+      "isAggregated": true
+    },
+    "geoChunked": {
+      "id": "geoChunked",
+      "href": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-042/arco/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_tur-spm-chl_nrt_l3-hr-mosaic_P1D-m_202107/geoChunked.zarr",
+      "type": "application/vnd+zarr",
+      "roles": [
+        "data"
+      ],
+      "title": "Geo-chunked dataset in Zarr",
+      "description": "An ARCO version of this dataset with a small chunk size in the spatial dimensions.\n    \nNote that the link (`href`) associated to this asset is the base directory\nof this dataset, but it cannot be accessed directly.\n\nTo download this dataset or part of it, \nuse a library such as [xarray](https://docs.xarray.dev/).",
+      "xarray:open_kwargs": {
+        "consolidated": true
+      },
+      "viewDims": {
+        "time": {
+          "chunkLen": {
+            "CHL": 244,
+            "SPM": 244,
+            "TUR": 244
+          },
+          "len": 2493,
+          "units": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 1577836800000,
+            "max": 1793145600000,
+            "step": 86400000,
+            "len": 2493
+          }
+        },
+        "latitude": {
+          "chunkLen": {
+            "CHL": 64,
+            "SPM": 64,
+            "TUR": 64
+          },
+          "len": 14040,
+          "units": "degrees_north",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 53.00046296296296,
+            "max": 65.99953703703704,
+            "step": 0.0009259259259259264,
+            "len": 14040
+          }
+        },
+        "longitude": {
+          "chunkLen": {
+            "CHL": 64,
+            "SPM": 64,
+            "TUR": 64
+          },
+          "len": 12594,
+          "units": "degrees_east",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 8.999825296995105,
+            "max": 31.000174703004888,
+            "step": 0.0017470300489168412,
+            "len": 12594
+          }
+        }
+      },
+      "viewVariables": {
+        "CHL": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 2351585.882352941
+        },
+        "SPM": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 2351585.882352941
+        },
+        "TUR": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 2351585.882352941
+        }
+      },
+      "isAggregated": false
+    }
+  },
+  "collection": "OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202"
+}

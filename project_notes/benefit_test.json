@@ -1,0 +1,17 @@
+{
+  "status": "proposed_not_run",
+  "primary_benefit": "Less effort to produce a reviewed supplementary sampling plan and brief.",
+  "primary_user": "Coastal monitoring sampling coordinator",
+  "comparison": "The same practitioner uses their current workflow and CoastAction on matched tasks with the same area, day, evidence, capacity, required sites and exclusions.",
+  "primary_metric": "Active minutes from receiving the fixed inputs to completing a reviewer-accepted plan and brief.",
+  "quality_guardrails": [
+    "Capacity and required-site constraints must be respected.",
+    "No excluded or unresolved-access site may be treated as field-ready.",
+    "Reviewer records omissions, corrections and reasons for overrides."
+  ],
+  "proposed_design": "Begin with one practitioner and three matched scenario pairs; counterbalance tool order to limit practice effects. Preserve task inputs and review criteria. This is a usability pilot, not a statistical efficacy claim.",
+  "analysis": "Report task-level times, differences, constraint violations and corrections. Do not claim improvement if faster outputs fail review or evidence is insufficient.",
+  "secondary_later_benefit": "Better characterisation with the same number of visits; requires an implemented planner and independent observations, which are not available in Steps 01-03.",
+  "observations": [],
+  "result": null
+}

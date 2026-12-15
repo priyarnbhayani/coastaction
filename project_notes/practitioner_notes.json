@@ -1,0 +1,33 @@
+{
+  "status": "unvalidated",
+  "outreach_sent": false,
+  "interviews": [],
+  "questions": [
+    "How do you currently choose supplementary chlorophyll sampling sites?",
+    "Which fixed stations, depths and quality procedures must be preserved?",
+    "What makes a suggested location unusable?",
+    "Which real sample, travel, staff or time limits apply?",
+    "What evidence would make you accept or override a suggestion?",
+    "Would a traceable plan and brief reduce work, and how should we measure that?"
+  ],
+  "booking_rule": "20-minute sessions; one slot per team in the first two hours after a checkpoint.",
+  "source_document": "CMS Hackathon Onboarding.pdf, pages 3-4, 13 and 18",
+  "suggested_expertise_matches": [
+    {
+      "name": "Lorinc Meszaros",
+      "listed_role": "Deltares, Advisor - Digital Services for Marine and Coastal Systems",
+      "suggested_topic": "Practical monitoring workflow, site usability and whether this decision tool is useful."
+    },
+    {
+      "name": "Camilo Melo",
+      "listed_role": "Balearic Island Coastal Observing and Forecasting System, Head of the modelling department",
+      "suggested_topic": "Comparability of model output and samples, coastal data coverage and validation."
+    },
+    {
+      "name": "Alina Sippolainen",
+      "listed_role": "A’PELAGO, Nordic Head of Accelerator",
+      "suggested_topic": "Pilot design and future adoption; availability and fit must be confirmed."
+    }
+  ],
+  "suggestion_status": "Role-based suggestions only; no appointment, contact, endorsement or availability is asserted."
+}

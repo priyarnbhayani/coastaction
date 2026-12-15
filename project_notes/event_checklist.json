@@ -1,0 +1,115 @@
+{
+  "checked_on": "2026-10-29",
+  "timezone": null,
+  "sources_checked": [
+    "official event page",
+    "official challenge page",
+    "organiser registration landing page",
+    "User-supplied CMS Hackathon Onboarding.pdf, pages 6-8, 12-16 and 18"
+  ],
+  "requirements": [
+    {
+      "item": "Event dates",
+      "status": "confirmed",
+      "finding": "The official event page lists 29-31 October 2026.",
+      "source_url": "https://events.marine.copernicus.eu/copernicus-marine-service-hackathon-2026"
+    },
+    {
+      "item": "Challenge alignment",
+      "status": "confirmed",
+      "finding": "The published themes include ocean research and knowledge, and protecting and restoring ocean health. CoastAction fits these as a project interpretation, not organiser approval.",
+      "source_url": "https://events.marine.copernicus.eu/copernicus-marine-service-hackathon-2026/content/themes"
+    },
+    {
+      "item": "Final submission cutoff and timezone",
+      "status": "partly_confirmed",
+      "finding": "Pitch materials are due Saturday 31 October 2026 at 08:30. The deck does not specify the timezone; confirm it with organisers before any conversion.",
+      "source_url": null,
+      "source_document": "CMS Hackathon Onboarding.pdf",
+      "source_pages": [
+        7,
+        8
+      ]
+    },
+    {
+      "item": "Required deliverables and submission route",
+      "status": "partly_confirmed",
+      "finding": "Every team submits a pitch video. The top 15 are selected for jury screening and Q&A. Exact upload link, accepted file formats and any supplementary files remain to confirm.",
+      "source_url": null,
+      "source_document": "CMS Hackathon Onboarding.pdf",
+      "source_pages": [
+        6,
+        8,
+        16
+      ]
+    },
+    {
+      "item": "Pitch length and Q&A",
+      "status": "confirmed",
+      "finding": "Three-minute pitch video and three minutes of jury Q&A for finalists. The submitted video is streamed during finalist pitching.",
+      "source_url": null,
+      "source_document": "CMS Hackathon Onboarding.pdf",
+      "source_pages": [
+        8,
+        16
+      ]
+    },
+    {
+      "item": "Team eligibility",
+      "status": "pending",
+      "finding": "Confirm team-size, member eligibility and team acceptance in the event workspace.",
+      "source_url": null
+    },
+    {
+      "item": "Code and data rules",
+      "status": "pending",
+      "finding": "Confirm event-specific rules on prior code, AI use, repository visibility, data licences and redistribution.",
+      "source_url": null
+    },
+    {
+      "item": "Judging criteria and weights",
+      "status": "partly_confirmed",
+      "finding": "Four official categories: Impact & Challenge Relevance; Progress; Innovativeness; Technical capabilities. Technical evaluation explicitly includes effective use of Copernicus Marine data and services. Numerical weights and scoring scale are not specified.",
+      "source_url": null,
+      "source_document": "CMS Hackathon Onboarding.pdf",
+      "source_pages": [
+        15
+      ]
+    },
+    {
+      "item": "Checkpoint deadlines",
+      "status": "partly_confirmed",
+      "finding": "Day 1 (29 October): Checkpoint 2 form due 23:59. Day 2 (30 October): Checkpoint 3 form due 16:00, followed by Checkpoint 3 at 17:00. All times are as printed; timezone unconfirmed.",
+      "source_url": null,
+      "source_document": "CMS Hackathon Onboarding.pdf",
+      "source_pages": [
+        7
+      ]
+    },
+    {
+      "item": "Mentoring access",
+      "status": "confirmed",
+      "finding": "Book 20-minute calls through Calendly. During the first two hours after a checkpoint, each team may book one slot; more can be booked afterwards. Slack Mentor Support also supports written questions.",
+      "source_url": null,
+      "source_document": "CMS Hackathon Onboarding.pdf",
+      "source_pages": [
+        12,
+        13,
+        18
+      ]
+    }
+  ],
+  "source_document_sha256": "80feb4526fd0398d46e9a4a4769a236a3679771cfbcded29959cbec5737a1523",
+  "timezone_status": "unconfirmed",
+  "final_submission": {
+    "local_date": "2026-10-31",
+    "local_time": "08:30",
+    "timezone": null,
+    "utc_timestamp": null,
+    "source_document": "CMS Hackathon Onboarding.pdf",
+    "source_pages": [
+      7,
+      8
+    ]
+  }
+}

@@ -1,0 +1,3715 @@
+{
+  "products": [
+    {
+      "title": "Baltic Sea, Bio-Geo-Chemical, L3, daily observation",
+      "product_id": "OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202",
+      "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202.jpg",
+      "description": "The High-Resolution Ocean Colour (HR-OC) Consortium (Brockmann Consult, Royal Belgian Institute of Natural Sciences, Flemish Institute for Technological Research) distributes Remote Sensing Reflectances (RRS, expressed in sr-1), Turbidity (TUR, expressed in FNU), Solid Particulate Matter Concentration (SPM, expressed in mg/l), spectral particulate backscattering (BBP, expressed in m-1) and chlorophyll-a concentration (CHL, expressed in µg/l) for the Sentinel 2/MSI sensor at 100m resolution for a 20km coastal zone. The products are delivered on a geographic lat-lon grid (EPSG:4326). RRS and BBP are delivered at nominal central bands of 443, 492, 560, 665, 704, 740, 783, 865 nm. The primary variable from which it is virtually possible to derive all the geophysical and transparency products is the spectral RRS. This, together with the spectral BBP, constitute the category of the 'optics' products. The spectral BBP product is generated from the RRS products using a quasi-analytical algorithm (Lee et al. 2002). The 'tur_tsm_chl' products include TUR, SPM and CHL. They are retrieved through the application of automated switching algorithms to the RRS spectra adapted to varying water conditions (Novoa et al. 2017). The GEOPHYSICAL product consists of the Chlorophyll-a concentration (CHL) retrieved via a multi-algorithm approach with optimized quality flagging (O'Reilly et al. 2019, Gons et al. 2005, Lavigne et al. 2021). The NRT products are generally provided withing 24 hours up to 3 days after end of the day. The RRS product is accompanied by a relative uncertainty estimate (unitless) derived by direct comparison of the products to corresponding fiducial reference measurements provided through the AERONET-OC network. \n\n\n**Processing information:**\n\nThe HR-OC processing system is deployed on Creodias where Sentinel 2/MSI L1C data are available. The production control element is being hosted within the infrastructure of Brockmann Consult. The processing chain consists of:\n* Resampling to 60m and mosaic generation of the set of Sentinel-2 MSI L1C granules of a single overpass that cover a single UTM zone.\n* Application of  a glint correction taking into account the detector viewing angles\n* Application of a coastal mask with 20km water + 20km land. The result is a L1C mosaic tile with data just in the coastal area optimized for compression.\n* Level 2 processing with pixel identification (IdePix), atmospheric correction (C2RCC and ACOLITE or iCOR), in-water processing and merging (HR-OC L2W processor). The result is a 60m product with the same extent as the L1C mosaic, with variables for optics, transparency, and geophysics, and with data filled in the water part of the coastal area.\n* invalid pixel identification takes into account  corrupted (L1) pixels, clouds, cloud shadow, glint, dry-fallen intertidal flats, coastal mixed-pixels, sea ice, melting ice, floating vegetation, non-water objects, and bottom reflection.\n* Daily L3 aggregation merges all Level 2 mosaics of a day. All valid water pixels are included in the 20km coastal stripes; all other values are set to NaN. There may be more than a single overpass a day, in particular in the northern regions. This step comprises resampling to the 100m target grid. \n* Monthly L4 aggregation combines all Level 3 products of a month and a single tile. The output is a set of 32 NetCDF datasets for (1) optics and (2) transparency, suspended matter and chlorophyll concentration respectively per month.\n* Gap filling combines all daily products of a period and generates (partially) gap-filled daily products again. The output of gap filling are 2 datasets for optics (BBP443 only), and (2) transparency, suspended matter and chlorophyll concentration and geophysics per day.\n\n\n**Description of observation methods/instruments:**\n\nOcean colour technique exploits the emerging electromagnetic radiation from the sea surface in different wavelengths. The spectral variability of this signal defines the so-called ocean colour which is affected by the presence of phytoplankton.\n\n\n**Quality / Accuracy / Calibration information:**\n\nA detailed description of the calibration and validation activities performed over this product can be found on the CMEMS web portal and in CMEMS-BGP_HR-QUID-009-201to212.\n\n\n**Suitability, Expected type of users / uses:**\n\nThis product is meant for use for educational purposes and for the managing of the marine safety, marine resources, marine and coastal environment and for climate and seasonal studies.\n\n**Dataset names: **\n\n*cmems_obs_oc_bal_bgc_tur-spm-chl_nrt_l3-hr-mosaic_P1D-m\n*cmems_obs_oc_bal_bgc_optics_nrt_l3-hr-mosaic_P1D-v01\n\n\n**Files format:**\n*netCDF-4, CF-1.7\n*INSPIRE compliant.\n\n**References:**\n\n* Lavigne, H., et al. (2021), Quality-control tests for OC4, OC5 and NIR-red satellite chlorophyll-a algorithms applied to coastal waters, Remote Sensing of Environment, in press.\n* Lee, Z. P., et al. (2002), Deriving inherent optical properties from water color: A multi- band quasi-analytical algorithm for optically deep waters, Applied Optics, 41, 5755-5772.\n* Novoa, S., et al. (2017), Atmospheric corrections and multi-conditional algorithm for multi-sensor remote sensing of suspended particulate matter in low-to-high turbidity levels coastal waters. Remote Sens., v. 9, 61.\n* Gons, et al. (2005), Effect of a waveband shift on chlorophyll retrieval from MERIS imagery of inland and coastal waters, J. Plankton Res., v. 27, n. 1, p. 125-127.\n* O'Reilly, et al. (2019), Chlorophyll algorithms for ocean color sensors-OC4, OC5 & OC6. Remote Sensing of Environment. 229, 32–47.\n",
+      "digital_object_identifier": "10.48670/moi-00079",
+      "sources": [
+        "Satellite observations"
+      ],
+      "processing_level": "Level 3",
+      "production_center": "BC (Germany)",
+      "keywords": [
+        "oceanographic-geographical-features",
+        "satellite-observation",
+        "surface-ratio-of-upwelling-radiance-emerging-from-sea-water-to-downwelling-radiative-flux-in-air",
+        "sea-water-turbidity",
+        "volume-backwards-scattering-coefficient-of-radiative-flux-in-sea-water-due-to-particles",
+        "mass-concentration-of-suspended-matter-in-sea-water",
+        "mass-concentration-of-chlorophyll-a-in-sea-water",
+        "near-real-time",
+        "marine-resources",
+        "marine-safety",
+        "coastal-marine-environment",
+        "weather-climate-and-seasonal-forecasting",
+        "baltic-sea",
+        "level-3"
+      ],
+      "datasets": [
+        {
+          "dataset_id": "cmems_obs-oc_bal_bgc-optics_nrt_l3-hr-mosaic_P1D-m",
+          "dataset_name": "CMEMS HR-OC Baltic Sea optical (rrs, bbp) daily observations mosaic",
+          "product_id": "OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202",
+          "digital_object_identifier": "10.48670/moi-00079",
+          "versions": [
+            {
+              "label": "202511",
+              "parts": [
+                {
+                  "name": "default",
+                  "services": [
+                    {
+                      "service_name": "original-files",
+                      "service_short_name": "files",
+                      "service_format": null,
+                      "uri": "https://s3.waw3-1.cloudferro.com/mdl-native-15/native/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs-oc_bal_bgc-optics_nrt_l3-hr-mosaic_P1D-m_202511",
+                      "variables": [
+                        {
+                          "short_name": "BBP443",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "BBP492",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "BBP560",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "BBP665",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "BBP704",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "BBP740",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "BBP783",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "BBP865",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS443",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS443_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS492",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS492_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS560",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS560_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS665",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS665_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS704",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS704_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS740",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS740_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS783",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS783_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS865",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS865_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        }
+                      ],
+                      "platforms_metadata": null,
+                      "arco_sparse_type": null
+                    },
+                    {
+                      "service_name": "wmts",
+                      "service_short_name": "wmts",
+                      "service_format": null,
+                      "uri": "https://wmts.marine.copernicus.eu/teroWmts/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs-oc_bal_bgc-optics_nrt_l3-hr-mosaic_P1D-m_202511?service=WMTS&request=GetCapabilities",
+                      "variables": [
+                        {
+                          "short_name": "BBP443",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "BBP492",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "BBP560",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "BBP665",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "BBP704",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "BBP740",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "BBP783",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "BBP865",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS443",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS443_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS492",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS492_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS560",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS560_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS665",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS665_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS704",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS704_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS740",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS740_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS783",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS783_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS865",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "RRS865_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        }
+                      ],
+                      "platforms_metadata": null,
+                      "arco_sparse_type": null
+                    },
+                    {
+                      "service_name": "arco-geo-series",
+                      "service_short_name": "geoseries",
+                      "service_format": "zarr",
+                      "uri": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-042/arco/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs-oc_bal_bgc-optics_nrt_l3-hr-mosaic_P1D-m_202511/timeChunked.zarr",
+                      "variables": [
+                        {
+                          "short_name": "BBP443",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "BBP492",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "BBP560",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "BBP665",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "BBP704",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "BBP740",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "BBP783",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "BBP865",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS443",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS443_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS492",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS492_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS560",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS560_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS665",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS665_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS704",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS704_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS740",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS740_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS783",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS783_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS865",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS865_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        }
+                      ],
+                      "platforms_metadata": null,
+                      "arco_sparse_type": null
+                    },
+                    {
+                      "service_name": "arco-time-series",
+                      "service_short_name": "timeseries",
+                      "service_format": "zarr",
+                      "uri": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-042/arco/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs-oc_bal_bgc-optics_nrt_l3-hr-mosaic_P1D-m_202511/geoChunked.zarr",
+                      "variables": [
+                        {
+                          "short_name": "BBP443",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "BBP492",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "BBP560",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "BBP665",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "BBP704",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "BBP740",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "BBP783",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "BBP865",
+                          "standard_name": "volume_backwards_scattering_coefficient_of_radiative_flux_in_sea_water",
+                          "units": "m-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS443",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS443_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS492",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS492_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS560",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS560_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS665",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS665_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS704",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS704_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS740",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS740_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS783",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS783_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS865",
+                          "standard_name": "surface_ratio_of_upwelling_radiance_emerging_from_sea_water_to_downwelling_radiative_flux_in_air",
+                          "units": "sr-1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "RRS865_UNC",
+                          "standard_name": null,
+                          "units": "1",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1759276800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        }
+                      ],
+                      "platforms_metadata": null,
+                      "arco_sparse_type": null
+                    }
+                  ],
+                  "retired_date": null,
+                  "released_date": "2025-11-25T13:00:00.000Z",
+                  "arco_updating_start_date": null,
+                  "arco_updated_date": "2026-10-29T16:19:55.050Z",
+                  "url_metadata": "https://s3.waw3-1.cloudferro.com/mdl-metadata/metadata/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs-oc_bal_bgc-optics_nrt_l3-hr-mosaic_P1D-m_202511/dataset.stac.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "dataset_id": "cmems_obs_oc_bal_bgc_geophy_nrt_l3-hr_P1D-m",
+          "dataset_name": "cmems_obs_oc_bal_bgc_geophy_nrt_l3-hr_P1D-m_202105",
+          "product_id": "OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202",
+          "digital_object_identifier": "10.48670/moi-00079",
+          "versions": [
+            {
+              "label": "202105",
+              "parts": [
+                {
+                  "name": "default",
+                  "services": [
+                    {
+                      "service_name": "original-files",
+                      "service_short_name": "files",
+                      "service_format": null,
+                      "uri": "https://s3.waw3-1.cloudferro.com/mdl-native-15/native/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_geophy_nrt_l3-hr_P1D-m_202105",
+                      "variables": [],
+                      "platforms_metadata": null,
+                      "arco_sparse_type": null
+                    }
+                  ],
+                  "retired_date": null,
+                  "released_date": null,
+                  "arco_updating_start_date": null,
+                  "arco_updated_date": null,
+                  "url_metadata": "https://s3.waw3-1.cloudferro.com/mdl-metadata/metadata/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_geophy_nrt_l3-hr_P1D-m_202105/dataset.stac.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "dataset_id": "cmems_obs_oc_bal_bgc_optics_nrt_l3-hr_P1D-m",
+          "dataset_name": "cmems_obs_oc_bal_bgc_optics_nrt_l3-hr_P1D-m_202105",
+          "product_id": "OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202",
+          "digital_object_identifier": "10.48670/moi-00079",
+          "versions": [
+            {
+              "label": "202105",
+              "parts": [
+                {
+                  "name": "default",
+                  "services": [
+                    {
+                      "service_name": "original-files",
+                      "service_short_name": "files",
+                      "service_format": null,
+                      "uri": "https://s3.waw3-1.cloudferro.com/mdl-native-15/native/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_optics_nrt_l3-hr_P1D-m_202105",
+                      "variables": [],
+                      "platforms_metadata": null,
+                      "arco_sparse_type": null
+                    }
+                  ],
+                  "retired_date": null,
+                  "released_date": null,
+                  "arco_updating_start_date": null,
+                  "arco_updated_date": null,
+                  "url_metadata": "https://s3.waw3-1.cloudferro.com/mdl-metadata/metadata/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_optics_nrt_l3-hr_P1D-m_202105/dataset.stac.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "dataset_id": "cmems_obs_oc_bal_bgc_transp_nrt_l3-hr_P1D-m",
+          "dataset_name": "cmems_obs_oc_bal_bgc_transp_nrt_l3-hr_P1D-m_202105",
+          "product_id": "OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202",
+          "digital_object_identifier": "10.48670/moi-00079",
+          "versions": [
+            {
+              "label": "202105",
+              "parts": [
+                {
+                  "name": "default",
+                  "services": [
+                    {
+                      "service_name": "original-files",
+                      "service_short_name": "files",
+                      "service_format": null,
+                      "uri": "https://s3.waw3-1.cloudferro.com/mdl-native-15/native/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_transp_nrt_l3-hr_P1D-m_202105",
+                      "variables": [],
+                      "platforms_metadata": null,
+                      "arco_sparse_type": null
+                    }
+                  ],
+                  "retired_date": null,
+                  "released_date": null,
+                  "arco_updating_start_date": null,
+                  "arco_updated_date": null,
+                  "url_metadata": "https://s3.waw3-1.cloudferro.com/mdl-metadata/metadata/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_transp_nrt_l3-hr_P1D-m_202105/dataset.stac.json"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "dataset_id": "cmems_obs_oc_bal_bgc_tur-spm-chl_nrt_l3-hr-mosaic_P1D-m",
+          "dataset_name": "CMEMS HR-OC Baltic Sea transparency (spm, tur) and geophysical (chl) daily observations mosaic",
+          "product_id": "OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202",
+          "digital_object_identifier": "10.48670/moi-00079",
+          "versions": [
+            {
+              "label": "202107",
+              "parts": [
+                {
+                  "name": "default",
+                  "services": [
+                    {
+                      "service_name": "original-files",
+                      "service_short_name": "files",
+                      "service_format": null,
+                      "uri": "https://s3.waw3-1.cloudferro.com/mdl-native-15/native/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_tur-spm-chl_nrt_l3-hr-mosaic_P1D-m_202107",
+                      "variables": [
+                        {
+                          "short_name": "CHL",
+                          "standard_name": "mass_concentration_of_chlorophyll_a_in_sea_water",
+                          "units": "mg m-3",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "SPM",
+                          "standard_name": "mass_concentration_of_suspended_matter_in_sea_water",
+                          "units": "g m-3",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "TUR",
+                          "standard_name": "sea_water_turbidity",
+                          "units": "FNU",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        }
+                      ],
+                      "platforms_metadata": null,
+                      "arco_sparse_type": null
+                    },
+                    {
+                      "service_name": "wmts",
+                      "service_short_name": "wmts",
+                      "service_format": null,
+                      "uri": "https://wmts.marine.copernicus.eu/teroWmts/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_tur-spm-chl_nrt_l3-hr-mosaic_P1D-m_202107?service=WMTS&request=GetCapabilities",
+                      "variables": [
+                        {
+                          "short_name": "CHL",
+                          "standard_name": "mass_concentration_of_chlorophyll_a_in_sea_water",
+                          "units": "mg m-3",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "SPM",
+                          "standard_name": "mass_concentration_of_suspended_matter_in_sea_water",
+                          "units": "g m-3",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        },
+                        {
+                          "short_name": "TUR",
+                          "standard_name": "sea_water_turbidity",
+                          "units": "FNU",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": []
+                        }
+                      ],
+                      "platforms_metadata": null,
+                      "arco_sparse_type": null
+                    },
+                    {
+                      "service_name": "arco-geo-series",
+                      "service_short_name": "geoseries",
+                      "service_format": "zarr",
+                      "uri": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-042/arco/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_tur-spm-chl_nrt_l3-hr-mosaic_P1D-m_202107/timeChunked.zarr",
+                      "variables": [
+                        {
+                          "short_name": "CHL",
+                          "standard_name": "mass_concentration_of_chlorophyll_a_in_sea_water",
+                          "units": "mg m-3",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1577836800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "SPM",
+                          "standard_name": "mass_concentration_of_suspended_matter_in_sea_water",
+                          "units": "g m-3",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1577836800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "TUR",
+                          "standard_name": "sea_water_turbidity",
+                          "units": "FNU",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1577836800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 1,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 1024,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        }
+                      ],
+                      "platforms_metadata": null,
+                      "arco_sparse_type": null
+                    },
+                    {
+                      "service_name": "arco-time-series",
+                      "service_short_name": "timeseries",
+                      "service_format": "zarr",
+                      "uri": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-042/arco/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_tur-spm-chl_nrt_l3-hr-mosaic_P1D-m_202107/geoChunked.zarr",
+                      "variables": [
+                        {
+                          "short_name": "CHL",
+                          "standard_name": "mass_concentration_of_chlorophyll_a_in_sea_water",
+                          "units": "mg m-3",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1577836800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "SPM",
+                          "standard_name": "mass_concentration_of_suspended_matter_in_sea_water",
+                          "units": "g m-3",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1577836800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        },
+                        {
+                          "short_name": "TUR",
+                          "standard_name": "sea_water_turbidity",
+                          "units": "FNU",
+                          "bbox": [
+                            8.999825296995105,
+                            53.00046296296296,
+                            31.000174703004888,
+                            65.99953703703704
+                          ],
+                          "coordinates": [
+                            {
+                              "coordinate_id": "time",
+                              "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                              "minimum_value": 1577836800000.0,
+                              "maximum_value": 1793145600000.0,
+                              "step": 86400000.0,
+                              "values": null,
+                              "chunking_length": 244,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "t"
+                            },
+                            {
+                              "coordinate_id": "latitude",
+                              "coordinate_unit": "degrees_north",
+                              "minimum_value": 53.00046296296296,
+                              "maximum_value": 65.99953703703704,
+                              "step": 0.0009259259259259264,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "y"
+                            },
+                            {
+                              "coordinate_id": "longitude",
+                              "coordinate_unit": "degrees_east",
+                              "minimum_value": 8.999825296995105,
+                              "maximum_value": 31.000174703004888,
+                              "step": 0.0017470300489168412,
+                              "values": null,
+                              "chunking_length": 64,
+                              "chunk_type": null,
+                              "chunk_reference_coordinate": null,
+                              "chunk_geometric_factor": null,
+                              "axis": "x"
+                            }
+                          ]
+                        }
+                      ],
+                      "platforms_metadata": null,
+                      "arco_sparse_type": null
+                    }
+                  ],
+                  "retired_date": null,
+                  "released_date": null,
+                  "arco_updating_start_date": null,
+                  "arco_updated_date": "2026-10-29T15:21:53.869Z",
+                  "url_metadata": "https://s3.waw3-1.cloudferro.com/mdl-metadata/metadata/OCEANCOLOUR_BAL_BGC_HR_L3_NRT_009_202/cmems_obs_oc_bal_bgc_tur-spm-chl_nrt_l3-hr-mosaic_P1D-m_202107/dataset.stac.json"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "product_user_manual": "https://documentation.marine.copernicus.eu/PUM/CMEMS-OC-PUM-009-201to212.pdf",
+      "quality_information_document": "https://documentation.marine.copernicus.eu/QUID/CMEMS-OC-QUID-009-201to212.pdf",
+      "synthesis_quality_overview": "https://documentation.marine.copernicus.eu/SQO/CMEMS-OC-SQO-009-201to212.pdf"
+    }
+  ]
+}
