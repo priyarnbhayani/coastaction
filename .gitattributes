@@ -1,0 +1,7 @@
+assets/nordic_coastline_10m.json -text
+source_records/emodnet/* -text
+*.zip binary
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.tif binary

@@ -1,0 +1,1303 @@
+{
+  "id": "cmems_mod_bal_bgc_anfc_P1D-m_202411",
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/datacube/v2.1.0/schema.json"
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          9.041582107543945,
+          53.008296966552734
+        ],
+        [
+          9.041582107543945,
+          65.8909912109375
+        ],
+        [
+          30.208656311035156,
+          65.8909912109375
+        ],
+        [
+          30.208656311035156,
+          53.008296966552734
+        ],
+        [
+          9.041582107543945,
+          53.008296966552734
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    9.041582107543945,
+    53.008296966552734,
+    30.208656311035156,
+    65.8909912109375
+  ],
+  "properties": {
+    "datetime": null,
+    "start_datetime": "2022-11-01T00:00:00Z",
+    "end_datetime": "2026-11-06T00:00:00Z",
+    "Conventions": "CF-1.0",
+    "comment": "Data on cropped native product grid. Horizontal velocities destaggered",
+    "compression": "yes",
+    "contact": "contact omitted",
+    "creation_date": "2024-11-20 09:24:59",
+    "easternmost_longitude": 30.208656311035156,
+    "file_quality_index": "1",
+    "grid_resolution": "~1 nautical mile (1min latitude; 1min40sec longitude)",
+    "institution": "Baltic MFC, PU Swedish Meteorological and Hydrological Institute",
+    "netcdf_version_id": "4.9.3-development of Jun 24 2024 19:24:09 $",
+    "northernmost_latitude": 65.8909912109375,
+    "references": "https://marine.copernicus.eu/",
+    "source": "CMEMS BAL MFC NEMO model output converted to NetCDF",
+    "southernmost_latitude": 53.008296966552734,
+    "start_date": "2024-11-25 12:00:00",
+    "stop_date": "2024-11-25 12:00:00",
+    "title": "CMEMS ERGOM daily integrated model fields",
+    "westernmost_longitude": 9.041582107543945,
+    "cube:dimensions": {
+      "time": {
+        "type": "temporal",
+        "extent": [
+          "2022-11-01T00:00:00Z",
+          "2026-11-06T00:00:00Z"
+        ],
+        "step": "P1D"
+      },
+      "elevation": {
+        "type": "spatial",
+        "axis": "z",
+        "extent": [
+          -712.024658203125,
+          -0.5016462206840515
+        ],
+        "values": [
+          -712.024658203125,
+          -687.9779052734375,
+          -663.9425048828125,
+          -639.9213256835938,
+          -615.9179077148438,
+          -591.9366455078125,
+          -567.98291015625,
+          -544.0635375976562,
+          -520.1868896484375,
+          -496.3633728027344,
+          -472.60589599609375,
+          -448.93035888671875,
+          -425.3562927246094,
+          -401.9076843261719,
+          -378.6138000488281,
+          -355.5102233886719,
+          -332.6397399902344,
+          -310.0535583496094,
+          -287.8121643066406,
+          -265.9862365722656,
+          -244.65684509277344,
+          -223.91526794433594,
+          -203.86167907714844,
+          -184.60281372070312,
+          -166.24795532226562,
+          -148.90380859375,
+          -132.66796875,
+          -117.62200164794922,
+          -103.82470703125,
+          -91.30695343017578,
+          -80.06874084472656,
+          -70.07921600341797,
+          -61.279541015625,
+          -53.58818435668945,
+          -46.907535552978516,
+          -41.13091278076172,
+          -36.14898681640625,
+          -31.855070114135742,
+          -28.148958206176758,
+          -24.93938446044922,
+          -22.14525604248047,
+          -19.69594383239746,
+          -17.53092384338379,
+          -15.59900951385498,
+          -13.857369422912598,
+          -12.270469665527344,
+          -10.809036254882812,
+          -9.449085235595703,
+          -8.171056747436523,
+          -6.959054946899414,
+          -5.80019998550415,
+          -4.684081077575684,
+          -3.6022984981536865,
+          -2.548084020614624,
+          -1.5159924030303955,
+          -0.5016462206840515
+        ],
+        "unit": "m"
+      },
+      "latitude": {
+        "type": "spatial",
+        "axis": "y",
+        "extent": [
+          53.008296966552734,
+          65.8909912109375
+        ],
+        "step": 0.016665839902179517,
+        "reference_system": 4326
+      },
+      "longitude": {
+        "type": "spatial",
+        "axis": "x",
+        "extent": [
+          9.041582107543945,
+          30.208656311035156
+        ],
+        "step": 0.02777831260300684,
+        "reference_system": 4326
+      }
+    },
+    "cube:variables": {
+      "cdom": {
+        "id": "cdom",
+        "dimensions": [
+          "time",
+          "elevation",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "mmol m-3",
+        "standardName": "mole_concentration_of_colored_dissolved_organic_matter_expressed_as_carbon_in_sea_water",
+        "abbreviation": "cdom",
+        "name": {
+          "en": "Mole concentration of colored dissolved organic matter expressed as carbon in sea water"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 0.49114040613174437,
+        "valueMax": 8.173218536376949,
+        "valueDiffMax": 3.841039065122602,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": false,
+        "colormapId": "viridis",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "chl": {
+        "id": "chl",
+        "dimensions": [
+          "time",
+          "elevation",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "mg m-3",
+        "standardName": "mass_concentration_of_chlorophyll_a_in_sea_water",
+        "abbreviation": "chl",
+        "name": {
+          "en": "Chlorophyll a Concentration"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 0.013442444130778313,
+        "valueMax": 4.346946792602536,
+        "valueDiffMax": 2.166752174235879,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": false,
+        "colormapId": "algae",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "dissic": {
+        "id": "dissic",
+        "dimensions": [
+          "time",
+          "elevation",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "mol m-3",
+        "standardName": "mole_concentration_of_dissolved_inorganic_carbon_in_sea_water",
+        "abbreviation": "dissic",
+        "name": {
+          "en": "Dissolved Inorganic Carbon Concentration"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 0.7881838846206665,
+        "valueMax": 2.3298356437683103,
+        "valueDiffMax": 0.7708258795738219,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": false,
+        "colormapId": "dense",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "fe": {
+        "id": "fe",
+        "dimensions": [
+          "time",
+          "elevation",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "mmol m-3",
+        "standardName": "mole_concentration_of_dissolved_iron_in_sea_water",
+        "abbreviation": "fe",
+        "name": {
+          "en": "Mole concentration of dissolved iron in sea water"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 0.11176657259464264,
+        "valueMax": 13.335134506225586,
+        "valueDiffMax": 6.611683966815471,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": true,
+        "colormapId": "dense",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "h2s": {
+        "id": "h2s",
+        "dimensions": [
+          "time",
+          "elevation",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "mmol m-3",
+        "standardName": "mole_concentration_of_hydrogen_sulfide_in_sea_water",
+        "abbreviation": "h2s",
+        "name": {
+          "en": "Mole concentration of hydrogen sulfide in sea water"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 0,
+        "valueMax": 2.293843463121383e-06,
+        "valueDiffMax": 1.1469217315606915e-06,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": false,
+        "colormapId": "viridis",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "kd": {
+        "id": "kd",
+        "dimensions": [
+          "time",
+          "elevation",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "1/m",
+        "standardName": "volume_attenuation_coefficient_of_downwelling_radiative_flux_in_sea_water",
+        "abbreviation": "kd",
+        "name": {
+          "en": "Light Attenuation Coefficient"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 0.3471793246269226,
+        "valueMax": 1.2192777395248413,
+        "valueDiffMax": 0.43604920744895936,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": false,
+        "colormapId": "viridis",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "nh4": {
+        "id": "nh4",
+        "dimensions": [
+          "time",
+          "elevation",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "mmol m-3",
+        "standardName": "mole_concentration_of_ammonium_in_sea_water",
+        "abbreviation": "nh4",
+        "name": {
+          "en": "Ammonium Concentration"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 0.009696226418018341,
+        "valueMax": 0.4325259542465208,
+        "valueDiffMax": 0.21141486391425124,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": true,
+        "colormapId": "dense",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "no3": {
+        "id": "no3",
+        "dimensions": [
+          "time",
+          "elevation",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "mmol m-3",
+        "standardName": "mole_concentration_of_nitrate_in_sea_water",
+        "abbreviation": "no3",
+        "name": {
+          "en": "Nitrate Concentration"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 0.7304880023002625,
+        "valueMax": 16.347507324218746,
+        "valueDiffMax": 7.808509660959242,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": true,
+        "colormapId": "matter",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "o2": {
+        "id": "o2",
+        "dimensions": [
+          "time",
+          "elevation",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "mmol m-3",
+        "standardName": "mole_concentration_of_dissolved_molecular_oxygen_in_sea_water",
+        "abbreviation": "o2",
+        "name": {
+          "en": "Dissolved Oxygen Concentration"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 25.921240692138678,
+        "valueMax": 397.3129626464843,
+        "valueDiffMax": 185.69586097717283,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": false,
+        "colormapId": "matter",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "o2b": {
+        "id": "o2b",
+        "dimensions": [
+          "time",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "mmol m-3",
+        "standardName": "mole_concentration_of_dissolved_molecular_oxygen_in_sea_water",
+        "abbreviation": "o2b",
+        "name": {
+          "en": "Dissolved Oxygen Concentration"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 5.2172411670881e-08,
+        "valueMax": 424.906694946289,
+        "valueDiffMax": 212.4533474470583,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": false,
+        "colormapId": "matter",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "pH": {
+        "id": "pH",
+        "dimensions": [
+          "time",
+          "elevation",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "1",
+        "standardName": "sea_water_ph_reported_on_total_scale",
+        "abbreviation": "pH",
+        "name": {
+          "en": "Sea water ph"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 6.91065673828125,
+        "valueMax": 8.405935287475586,
+        "valueDiffMax": 0.7476392745971681,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": false,
+        "colormapId": "viridis",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "phyc": {
+        "id": "phyc",
+        "dimensions": [
+          "time",
+          "elevation",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "mmol m-3",
+        "standardName": "mole_concentration_of_phytoplankton_expressed_as_carbon_in_sea_water",
+        "abbreviation": "phyc",
+        "name": {
+          "en": "Phytoplankton Concentration"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 0.0356224799156189,
+        "valueMax": 11.87477760314941,
+        "valueDiffMax": 5.9195775616168955,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": false,
+        "colormapId": "matter",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "po4": {
+        "id": "po4",
+        "dimensions": [
+          "time",
+          "elevation",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "mmol m-3",
+        "standardName": "mole_concentration_of_phosphate_in_sea_water",
+        "abbreviation": "po4",
+        "name": {
+          "en": "Phosphate Concentration"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 0.073378044962883,
+        "valueMax": 5.687037086486802,
+        "valueDiffMax": 2.8068295207619594,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": true,
+        "colormapId": "dense",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "si": {
+        "id": "si",
+        "dimensions": [
+          "time",
+          "elevation",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "mmol m-3",
+        "standardName": "mole_concentration_of_silicate_in_sea_water",
+        "abbreviation": "si",
+        "name": {
+          "en": "Silica Concentration"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 2.6810471534729006,
+        "valueMax": 118.14541625976562,
+        "valueDiffMax": 57.73218455314636,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": true,
+        "colormapId": "dense",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "spCO2": {
+        "id": "spCO2",
+        "dimensions": [
+          "time",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "Pa",
+        "standardName": "surface_partial_pressure_of_carbon_dioxide_in_sea_water",
+        "abbreviation": "spCO2",
+        "name": {
+          "en": "Surface partial pressure of carbon dioxide"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 19.18758354187012,
+        "valueMax": 65.83823944091795,
+        "valueDiffMax": 23.325327949523913,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": false,
+        "colormapId": "viridis",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "zooc": {
+        "id": "zooc",
+        "dimensions": [
+          "time",
+          "elevation",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "mmol m-3",
+        "standardName": "mole_concentration_of_zooplankton_expressed_as_carbon_in_sea_water",
+        "abbreviation": "zooc",
+        "name": {
+          "en": "Zooplankton Concentration"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 0.029167371541261672,
+        "valueMax": 1.7489822292327877,
+        "valueDiffMax": 0.859907428845763,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": false,
+        "colormapId": "matter",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      },
+      "zsd": {
+        "id": "zsd",
+        "dimensions": [
+          "time",
+          "latitude",
+          "longitude"
+        ],
+        "type": "data",
+        "unit": "m",
+        "standardName": "secchi_depth_of_sea_water",
+        "abbreviation": "zsd",
+        "name": {
+          "en": "Secchi depth"
+        },
+        "unitConversion": null,
+        "missingValue": -999,
+        "offset": null,
+        "scale": null,
+        "valueMin": 1.388114821910858,
+        "valueMax": 4.045688953399658,
+        "valueDiffMax": 1.3287870657443999,
+        "valueDiffRelMax": 25,
+        "valueClamp": true,
+        "hasLogScale": true,
+        "logScale": false,
+        "colormapId": "viridis",
+        "colormapInvert": false,
+        "colormapDiffId": "balance",
+        "colormapDiffInvert": false,
+        "valueColor": false
+      }
+    },
+    "admp_in_preparation": false,
+    "admp_released_date": "2024-11-26T13:00:00.000Z",
+    "admp_retired_date": "2027-01-12T13:00:00.000Z",
+    "admp_updated": "2026-10-29T20:18:38.865494Z",
+    "admp_updating_start_date": null,
+    "admp_updated_data": "2026-10-29T20:18:37.526Z",
+    "admp_sample_period": "day",
+    "admp_title": "Daily"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.stac.json",
+      "title": "Copernicus Marine Data Store",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../product.stac.json",
+      "title": "BALTICSEA_ANALYSISFORECAST_BGC_003_007",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../product.stac.json",
+      "title": "BALTICSEA_ANALYSISFORECAST_BGC_003_007",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "native": {
+      "id": "native",
+      "href": "https://s3.waw3-1.cloudferro.com/mdl-native-11/native/BALTICSEA_ANALYSISFORECAST_BGC_003_007/cmems_mod_bal_bgc_anfc_P1D-m_202411",
+      "type": "application/x-netcdf",
+      "roles": [
+        "data"
+      ],
+      "title": "Native dataset",
+      "description": "The original, non-ARCO version of this dataset, as published by the data provider."
+    },
+    "wmts": {
+      "id": "wmts",
+      "href": "https://wmts.marine.copernicus.eu/teroWmts/BALTICSEA_ANALYSISFORECAST_BGC_003_007/cmems_mod_bal_bgc_anfc_P1D-m_202411?service=WMTS&request=GetCapabilities",
+      "type": "application/xml",
+      "roles": [
+        "visual"
+      ],
+      "title": "OGC Web Map Tile Service (WMTS)",
+      "description": "Georeferenced map tiles using the OGC WMTS standard."
+    },
+    "timeChunked": {
+      "id": "timeChunked",
+      "href": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-001/arco/BALTICSEA_ANALYSISFORECAST_BGC_003_007/cmems_mod_bal_bgc_anfc_P1D-m_202411/timeChunked.zarr",
+      "type": "application/vnd+zarr",
+      "roles": [
+        "data"
+      ],
+      "title": "Time-chunked dataset in Zarr",
+      "description": "An ARCO version of this dataset with a small chunk size in the temporal dimension.\n    \nNote that the link (`href`) associated to this asset is the base directory\nof this dataset, but it cannot be accessed directly.\n\nTo download this dataset or part of it, \nuse a library such as [xarray](https://docs.xarray.dev/).",
+      "xarray:open_kwargs": {
+        "consolidated": true
+      },
+      "viewDims": {
+        "time": {
+          "chunkLen": {
+            "cdom": 2,
+            "chl": 2,
+            "dissic": 2,
+            "fe": 2,
+            "h2s": 2,
+            "kd": 2,
+            "nh4": 2,
+            "no3": 2,
+            "o2": 2,
+            "o2b": 2,
+            "pH": 2,
+            "phyc": 2,
+            "po4": 2,
+            "si": 2,
+            "spCO2": 2,
+            "zooc": 2,
+            "zsd": 2
+          },
+          "len": 1467,
+          "units": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 1667260800000,
+            "max": 1793923200000,
+            "step": 86400000,
+            "len": 1467
+          }
+        },
+        "elevation": {
+          "chunkLen": {
+            "cdom": 1,
+            "chl": 1,
+            "dissic": 1,
+            "fe": 1,
+            "h2s": 1,
+            "kd": 1,
+            "nh4": 1,
+            "no3": 1,
+            "o2": 1,
+            "pH": 1,
+            "phyc": 1,
+            "po4": 1,
+            "si": 1,
+            "zooc": 1
+          },
+          "len": 56,
+          "units": "m",
+          "coords": {
+            "type": "explicit",
+            "values": [
+              -712.024658203125,
+              -687.9779052734375,
+              -663.9425048828125,
+              -639.9213256835938,
+              -615.9179077148438,
+              -591.9366455078125,
+              -567.98291015625,
+              -544.0635375976562,
+              -520.1868896484375,
+              -496.3633728027344,
+              -472.60589599609375,
+              -448.93035888671875,
+              -425.3562927246094,
+              -401.9076843261719,
+              -378.6138000488281,
+              -355.5102233886719,
+              -332.6397399902344,
+              -310.0535583496094,
+              -287.8121643066406,
+              -265.9862365722656,
+              -244.65684509277344,
+              -223.91526794433594,
+              -203.86167907714844,
+              -184.60281372070312,
+              -166.24795532226562,
+              -148.90380859375,
+              -132.66796875,
+              -117.62200164794922,
+              -103.82470703125,
+              -91.30695343017578,
+              -80.06874084472656,
+              -70.07921600341797,
+              -61.279541015625,
+              -53.58818435668945,
+              -46.907535552978516,
+              -41.13091278076172,
+              -36.14898681640625,
+              -31.855070114135742,
+              -28.148958206176758,
+              -24.93938446044922,
+              -22.14525604248047,
+              -19.69594383239746,
+              -17.53092384338379,
+              -15.59900951385498,
+              -13.857369422912598,
+              -12.270469665527344,
+              -10.809036254882812,
+              -9.449085235595703,
+              -8.171056747436523,
+              -6.959054946899414,
+              -5.80019998550415,
+              -4.684081077575684,
+              -3.6022984981536865,
+              -2.548084020614624,
+              -1.5159924030303955,
+              -0.5016462206840515
+            ]
+          }
+        },
+        "latitude": {
+          "chunkLen": {
+            "cdom": 774,
+            "chl": 774,
+            "dissic": 774,
+            "fe": 774,
+            "h2s": 774,
+            "kd": 774,
+            "nh4": 774,
+            "no3": 774,
+            "o2": 774,
+            "o2b": 774,
+            "pH": 774,
+            "phyc": 774,
+            "po4": 774,
+            "si": 774,
+            "spCO2": 774,
+            "zooc": 774,
+            "zsd": 774
+          },
+          "len": 774,
+          "units": "degrees_north",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 53.008296966552734,
+            "max": 65.8909912109375,
+            "step": 0.016665839902179517,
+            "len": 774
+          }
+        },
+        "longitude": {
+          "chunkLen": {
+            "cdom": 763,
+            "chl": 763,
+            "dissic": 763,
+            "fe": 763,
+            "h2s": 763,
+            "kd": 763,
+            "nh4": 763,
+            "no3": 763,
+            "o2": 763,
+            "o2b": 763,
+            "pH": 763,
+            "phyc": 763,
+            "po4": 763,
+            "si": 763,
+            "spCO2": 763,
+            "zooc": 763,
+            "zsd": 763
+          },
+          "len": 763,
+          "units": "degrees_east",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 9.041582107543945,
+            "max": 30.208656311035156,
+            "step": 0.02777831260300684,
+            "len": 763
+          }
+        }
+      },
+      "viewVariables": {
+        "cdom": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        },
+        "chl": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        },
+        "dissic": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        },
+        "fe": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        },
+        "h2s": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        },
+        "kd": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        },
+        "nh4": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        },
+        "no3": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        },
+        "o2": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        },
+        "o2b": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        },
+        "pH": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        },
+        "phyc": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        },
+        "po4": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        },
+        "si": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        },
+        "spCO2": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        },
+        "zooc": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        },
+        "zsd": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1749813.3333333333
+        }
+      },
+      "isAggregated": false
+    },
+    "geoChunked": {
+      "id": "geoChunked",
+      "href": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-001/arco/BALTICSEA_ANALYSISFORECAST_BGC_003_007/cmems_mod_bal_bgc_anfc_P1D-m_202411/geoChunked.zarr",
+      "type": "application/vnd+zarr",
+      "roles": [
+        "data"
+      ],
+      "title": "Geo-chunked dataset in Zarr",
+      "description": "An ARCO version of this dataset with a small chunk size in the spatial dimensions.\n    \nNote that the link (`href`) associated to this asset is the base directory\nof this dataset, but it cannot be accessed directly.\n\nTo download this dataset or part of it, \nuse a library such as [xarray](https://docs.xarray.dev/).",
+      "xarray:open_kwargs": {
+        "consolidated": true
+      },
+      "viewDims": {
+        "time": {
+          "chunkLen": {
+            "cdom": 152,
+            "chl": 152,
+            "dissic": 152,
+            "fe": 152,
+            "h2s": 152,
+            "kd": 152,
+            "nh4": 152,
+            "no3": 152,
+            "o2": 152,
+            "o2b": 152,
+            "pH": 152,
+            "phyc": 152,
+            "po4": 152,
+            "si": 152,
+            "spCO2": 152,
+            "zooc": 152,
+            "zsd": 152
+          },
+          "len": 1467,
+          "units": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 1667260800000,
+            "max": 1793923200000,
+            "step": 86400000,
+            "len": 1467
+          }
+        },
+        "elevation": {
+          "chunkLen": {
+            "cdom": 2,
+            "chl": 2,
+            "dissic": 2,
+            "fe": 2,
+            "h2s": 2,
+            "kd": 2,
+            "nh4": 2,
+            "no3": 2,
+            "o2": 2,
+            "pH": 2,
+            "phyc": 2,
+            "po4": 2,
+            "si": 2,
+            "zooc": 2
+          },
+          "len": 56,
+          "units": "m",
+          "coords": {
+            "type": "explicit",
+            "values": [
+              -712.024658203125,
+              -687.9779052734375,
+              -663.9425048828125,
+              -639.9213256835938,
+              -615.9179077148438,
+              -591.9366455078125,
+              -567.98291015625,
+              -544.0635375976562,
+              -520.1868896484375,
+              -496.3633728027344,
+              -472.60589599609375,
+              -448.93035888671875,
+              -425.3562927246094,
+              -401.9076843261719,
+              -378.6138000488281,
+              -355.5102233886719,
+              -332.6397399902344,
+              -310.0535583496094,
+              -287.8121643066406,
+              -265.9862365722656,
+              -244.65684509277344,
+              -223.91526794433594,
+              -203.86167907714844,
+              -184.60281372070312,
+              -166.24795532226562,
+              -148.90380859375,
+              -132.66796875,
+              -117.62200164794922,
+              -103.82470703125,
+              -91.30695343017578,
+              -80.06874084472656,
+              -70.07921600341797,
+              -61.279541015625,
+              -53.58818435668945,
+              -46.907535552978516,
+              -41.13091278076172,
+              -36.14898681640625,
+              -31.855070114135742,
+              -28.148958206176758,
+              -24.93938446044922,
+              -22.14525604248047,
+              -19.69594383239746,
+              -17.53092384338379,
+              -15.59900951385498,
+              -13.857369422912598,
+              -12.270469665527344,
+              -10.809036254882812,
+              -9.449085235595703,
+              -8.171056747436523,
+              -6.959054946899414,
+              -5.80019998550415,
+              -4.684081077575684,
+              -3.6022984981536865,
+              -2.548084020614624,
+              -1.5159924030303955,
+              -0.5016462206840515
+            ]
+          }
+        },
+        "latitude": {
+          "chunkLen": {
+            "cdom": 32,
+            "chl": 32,
+            "dissic": 32,
+            "fe": 32,
+            "h2s": 32,
+            "kd": 32,
+            "nh4": 32,
+            "no3": 32,
+            "o2": 32,
+            "o2b": 32,
+            "pH": 32,
+            "phyc": 32,
+            "po4": 32,
+            "si": 32,
+            "spCO2": 32,
+            "zooc": 32,
+            "zsd": 32
+          },
+          "len": 774,
+          "units": "degrees_north",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 53.008296966552734,
+            "max": 65.8909912109375,
+            "step": 0.016665839902179517,
+            "len": 774
+          }
+        },
+        "longitude": {
+          "chunkLen": {
+            "cdom": 64,
+            "chl": 64,
+            "dissic": 64,
+            "fe": 64,
+            "h2s": 64,
+            "kd": 64,
+            "nh4": 64,
+            "no3": 64,
+            "o2": 64,
+            "o2b": 64,
+            "pH": 64,
+            "phyc": 64,
+            "po4": 64,
+            "si": 64,
+            "spCO2": 64,
+            "zooc": 64,
+            "zsd": 64
+          },
+          "len": 763,
+          "units": "degrees_east",
+          "coords": {
+            "type": "minMaxStep",
+            "min": 9.041582107543945,
+            "max": 30.208656311035156,
+            "step": 0.02777831260300684,
+            "len": 763
+          }
+        }
+      },
+      "viewVariables": {
+        "cdom": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1464922.3529411766
+        },
+        "chl": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1464922.3529411766
+        },
+        "dissic": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1464922.3529411766
+        },
+        "fe": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1464922.3529411766
+        },
+        "h2s": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1464922.3529411766
+        },
+        "kd": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1464922.3529411766
+        },
+        "nh4": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1464922.3529411766
+        },
+        "no3": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1464922.3529411766
+        },
+        "o2": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1464922.3529411766
+        },
+        "o2b": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 732461.1764705883
+        },
+        "pH": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1464922.3529411766
+        },
+        "phyc": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1464922.3529411766
+        },
+        "po4": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1464922.3529411766
+        },
+        "si": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1464922.3529411766
+        },
+        "spCO2": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 732461.1764705883
+        },
+        "zooc": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 1464922.3529411766
+        },
+        "zsd": {
+          "dtype": "<f4",
+          "itemSize": 4,
+          "chunkSize": 732461.1764705883
+        }
+      },
+      "isAggregated": false
+    }
+  },
+  "collection": "BALTICSEA_ANALYSISFORECAST_BGC_003_007"
+}

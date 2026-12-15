@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "name": "Helsinki coastal investigation",
+  "primary_user": "coastal_monitoring_sampling_coordinator",
+  "question": "Where should additional surface chlorophyll-a samples be collected to characterise the selected coastal area?",
+  "region": {
+    "name": "Helsinki coast, Gulf of Finland",
+    "west": 24.8,
+    "east": 25.3,
+    "south": 60.0,
+    "north": 60.25,
+    "crs": "EPSG:4326"
+  },
+  "window": {
+    "start": "2026-11-06T00:00:00Z",
+    "end_exclusive": "2026-11-07T00:00:00Z",
+    "mode": "forecast_snapshot",
+    "model_support": "daily_mean"
+  },
+  "depth": {
+    "target_m": 0.5,
+    "minimum_m": 0.0,
+    "maximum_m": 1.0,
+    "source_depth_m": null
+  },
+  "comparison": {
+    "variable": "chlorophyll_a",
+    "canonical_unit": "ug/L",
+    "method": "within_area_percentile",
+    "percentile": 75.0,
+    "operator": "strictly_greater",
+    "reference": "valid_native_model_water_cells_before_site_exclusions",
+    "interpretation": "relative_screening_not_ecological_status"
+  },
+  "constraints": {
+    "sample_capacity": 4,
+    "required_site_ids": [],
+    "excluded_site_ids": [],
+    "completed_site_ids": [],
+    "minimum_spacing_m": 2000.0,
+    "travel_limit_km": null,
+    "travel_basis": null,
+    "travel_feasibility": "not_evaluated"
+  },
+  "settings_status": {
+    "region": {
+      "state": "proposed",
+      "basis": "Helsinki coastal demonstration footprint; local coverage and water mask unverified."
+    },
+    "window": {
+      "state": "proposed",
+      "basis": "User-supplied model file is valid 2026-11-06 UTC; model issue time is not available in the supplied file."
+    },
+    "depth": {
+      "state": "proposed",
+      "basis": "0.5 m target within 0-1 m; source-depth compatibility unverified."
+    },
+    "comparison": {
+      "state": "proposed",
+      "basis": "75th percentile is a transparent demonstration convention, not an ecological threshold."
+    },
+    "capacity": {
+      "state": "proposed",
+      "basis": "Four unique visits is the current demonstration resource assumption."
+    },
+    "spacing": {
+      "state": "proposed",
+      "basis": "2 km is a proposed spacing rule, not a proven optimum or independence guarantee."
+    },
+    "site_access": {
+      "state": "proposed",
+      "basis": "No operator-approved access or exclusion layer has been supplied."
+    }
+  },
+  "human_review_required": true,
+  "user_need_status": "unvalidated",
+  "data_status": "not_yet_resolved",
+  "expected_output": "A reviewed plan within the remaining visit capacity, including outstanding required sites, site IDs, coordinates, evidence, selection reasons, data gaps and any shortfall."
+}

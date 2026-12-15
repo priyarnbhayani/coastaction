@@ -1,0 +1,41 @@
+{
+  "schema": "coastaction.bathymetry-source.v1",
+  "source_name": "EMODnet Bathymetry 2022 mean digital terrain model",
+  "source_page": "https://emodnet.ec.europa.eu/en/bathymetry",
+  "service": "https://ows.emodnet-bathymetry.eu/wcs",
+  "coverage_id": "emodnet__mean_2022",
+  "file": "danish_seas_2022.tif",
+  "sha256": "68e28207bf03714219575ba3b3a7b00bc706e85b354e4bc2a239c729d5660ed1",
+  "retrieved_at_utc": "2026-10-30T20:11:59.296661+00:00",
+  "crs": "EPSG:4326",
+  "bbox": [
+    10.0,
+    55.0,
+    13.0,
+    59.0
+  ],
+  "original_resolution_arcseconds": 3.75,
+  "retrieved_resolution_arcseconds": 7.5,
+  "vertical_datum": "Lowest Astronomical Tide",
+  "units": "metres",
+  "value_convention": "negative below datum, positive above datum",
+  "subset_request": {
+    "service": "WCS",
+    "version": "2.0.1",
+    "request": "GetCoverage",
+    "coverageId": "emodnet__mean_2022",
+    "subset": [
+      "Lat(55,59)",
+      "Long(10,13)"
+    ],
+    "format": "image/tiff",
+    "scaleFactor": 0.5
+  },
+  "interpolation": "WCS provider default during scaling; containing raster pixel at lookup",
+  "metadata_note": "The WCS DescribeCoverage response labels units W.m-2.Sr-1; this conflicts with the EMODnet product description, which specifies depth in metres. The raster values were independently sanity-checked against an EMODnet 2018 sample.",
+  "limitations": "Generalised, provider-resampled 2022 grid; not a navigation chart and not a verification of access or safety.",
+  "service_metadata_sha256": {
+    "coverage_description.xml": "a74ca89d43fc991b550257f8227319c0adc9b6faa46422488d5b470be1bcb2d9",
+    "wcs_capabilities.xml.gz": "64d01411420d4e30c0d2b0aa60d3453c46fdf68dd3dacd082cbc0c567e748f0a"
+  }
+}

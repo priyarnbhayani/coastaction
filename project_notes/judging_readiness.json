@@ -1,0 +1,32 @@
+{
+  "status": "official_categories_confirmed",
+  "checked_on": "2026-10-30",
+  "official_weights": null,
+  "official_scoring_scale": null,
+  "status_note": "Official categories confirmed from CMS Hackathon Onboarding.pdf, page 15. Evidence-to-prepare entries are our project interpretation. The deck gives no numeric weights or scoring scale.",
+  "source_document": "CMS Hackathon Onboarding.pdf",
+  "source_page": 15,
+  "public_event_page": "https://new.ultrahack.org/hackathons/copernicus-marine-service-hackathon-2026",
+  "criteria": [
+    {
+      "criterion": "Impact & Challenge Relevance",
+      "evidence_to_prepare": "A specific monitoring decision, actual target-user feedback, and a clear contribution to ocean observation and European Ocean Pact objectives.",
+      "current_position": "A defined coastal sampling decision and a named prospective pilot organisation. Practitioner need and environmental benefit remain unvalidated."
+    },
+    {
+      "criterion": "Progress",
+      "evidence_to_prepare": "Changes made during the hackathon, backed by commits and working versions, plus a credible next development or pilot step.",
+      "current_position": "Runnable evidence-to-plan workflow, source history, reproducible cached case and 36 model-only benchmark plans; demonstration and pitch remain to be recorded."
+    },
+    {
+      "criterion": "Innovativeness",
+      "evidence_to_prepare": "An improved evidence-to-sampling decision workflow and a fair comparison with existing/manual or simple baseline approaches.",
+      "current_position": "Transparent sampling plan plus two baselines and an experimental simulated update. Real practitioner comparison and independent accuracy remain unmeasured."
+    },
+    {
+      "criterion": "Technical capabilities",
+      "evidence_to_prepare": "A clear working demonstration, effective use of Copernicus Marine data and services, and technical and practical feasibility.",
+      "current_position": "Recent Kattegat model\u2013satellite comparison plus four native-QC-screened historical field observations; deterministic plans, offline replay and export work. Independent planner performance, routes and site access are not established."
+    }
+  ]
+}
