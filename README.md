@@ -32,7 +32,7 @@ The two approaches give different results when measured by distance. In Skagerra
 
 ## Evidence and limits
 
-Each [case](demo) contains a mission, processed candidate grid, original comparison and benchmark rows. Across 144 archived method runs, 128 completed, 15 were classified infeasible and one search was incomplete. Run `python -m pytest -q` to check the implementation, including whether the planner reproduces all twelve original four-visit selections. On Windows use a short checkout and a short temporary directory.
+Each [case](demo) contains a mission, processed candidate grid, original comparison and benchmark rows. Across 144 archived method runs, 128 completed, 15 were classified infeasible and one search was incomplete. Run `python -m pytest -q` to check the implementation, including whether the planner reproduces all twelve original four-visit selections. On Windows use a short checkout and a short temporary directory. For the PDF consistency tests, install `python -m pip install pypdf==7.4.0` if the system `pdftotext` utility is unavailable or fails to read from standard input.
 
 - Model and satellite comparisons use the same UTC day and require at least 25% valid satellite coverage per cell. Helsinki has no qualifying same-day satellite comparison.
 - [Experimental Gaussian process updates](src/coastaction/planning/adaptive.py) condition log chlorophyll residuals on observations. Only four historical matches were available in Skagerrak and one in Landskrona. Independent field benefit and model calibration remain open questions.

@@ -29,6 +29,12 @@ def context(inputs):
 
 
 def text_from_pdf(pdf):
+    try:
+        from pypdf import PdfReader
+    except ImportError:
+        pass
+    else:
+        return "\n".join(page.extract_text() for page in PdfReader(BytesIO(pdf)).pages)
     if shutil.which("pdftotext") is None:pytest.skip("System PDF text extraction is unavailable.")
     result=subprocess.run(["pdftotext","-layout","-","-"],input=pdf,capture_output=True,check=True)
     return result.stdout.decode()
