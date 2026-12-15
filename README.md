@@ -2,7 +2,7 @@
 
 [Compare sampling plans across four study areas](https://priyarnbhayani.github.io/#coast)
 
-CoastAction compares where a coastal monitoring team could collect four water samples under two different priorities. One gives preference to high chlorophyll-a estimates. The other gives preference to locations where a marine model and satellite observations disagree.
+Darshil and I looked at where to collect four water samples. We compared two reasons for visiting a site. One was a high estimate of chlorophyll-a. The other was a gap between the satellite reading and the marine model’s estimate. In Skagerrak, the plan that covered more nearby cells also left the average cell farther from a sampling site.
 
 ![Kattegat source disagreement map, four visits and strategy comparison](docs/kattegat.png)
 
@@ -45,7 +45,7 @@ Each [case](demo) contains a mission, processed candidate grid, original compari
 
 ## Sources and credit
 
-The original data, credentials and model weights are excluded from this branch of the repository. Some experiments require additional local inputs.
+The four examples use saved grids. Rebuilding them from the original marine data requires separate downloads and your own Copernicus account.
 
 Generated using E.U. Copernicus Marine Service Information. [Baltic biogeochemical model](https://doi.org/10.48670/moi-00009) · [Ocean colour](https://doi.org/10.48670/moi-00079) · [In situ observations](https://doi.org/10.48670/moi-00032). Coastline from Natural Earth. Research seabed fixture from EMODnet Bathymetry 2022. Two catalogue snapshots omit contact addresses.
 
