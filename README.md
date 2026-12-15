@@ -1,6 +1,6 @@
 # CoastAction
 
-**Where should a coastal monitoring team collect four water samples?** Explore how site choices change when the priority shifts from high chlorophyll-a estimates to disagreement between a marine model and satellite observations.
+CoastAction compares where a coastal monitoring team could collect four water samples under two different priorities. One gives preference to high chlorophyll-a estimates. The other gives preference to locations where a marine model and satellite observations disagree.
 
 ![Kattegat source disagreement map, four visits and strategy comparison](docs/kattegat.png)
 
@@ -28,7 +28,7 @@ The balanced planner greedily combines relative signal rank (65%) and incrementa
 | [Landskrona · 15 Jul 2023](demo/landskrona/comparison.csv) | 12.1% | 12.9% | 15.5% |
 | [Kattegat · 28 Oct 2026](demo/kattegat/comparison.csv) | 4.3% | 4.3% | 5.9% |
 
-A different metric changes the conclusion. In Skagerrak the mean distance from a grid cell to the nearest visit was 12.2 km for spread sites and 20.6 km for the balanced plan. A monitoring team concerned with regional representation might choose the spread plan.
+The two approaches give different results when measured by distance. In Skagerrak, the mean distance from a grid cell to the nearest visit was 12.2 km for spread sites and 20.6 km for the balanced plan. A monitoring team concerned with regional representation might choose the spread plan.
 
 ## Evidence and limits
 
