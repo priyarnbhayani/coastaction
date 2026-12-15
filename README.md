@@ -1,5 +1,5 @@
 # CoastAction
 
-Compare coastal sampling plans against two baselines and update site choices as observations arrive. Independent field validation remains open.
+CoastAction compares coastal sampling plans with two baseline strategies and updates the choice of sites as new observations arrive. Independent field validation is still needed.
 
-This source selection excludes the original data, credentials and model weights. Some experiments require additional local inputs.
+The original data, credentials and model weights are excluded from this branch of the repository. Some experiments require additional local inputs.
